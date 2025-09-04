@@ -9,15 +9,16 @@ return new class extends Migration {
     {
         Schema::create('employees', function (Blueprint $table) {
             $table->id();
-            $table->unsignedInteger('eid')->unique(); // Company EID
+            $table->unsignedBigInteger('eid')->unique();   // safer headroom
             $table->string('name');
+
             $table->string('email')->nullable()->unique();
             $table->string('mobile')->nullable()->unique();
 
             $table->foreignId('department_id')
-                  ->constrained()
+                  ->constrained()        // departments(id)
                   ->cascadeOnUpdate()
-                  ->restrictOnDelete();
+                  ->restrictOnDelete();  // change to ->nullOnDelete() + nullable() if desired
 
             $table->foreignId('designation_id')
                   ->constrained()
@@ -32,8 +33,9 @@ return new class extends Migration {
             $table->enum('status', ['active','inactive'])->default('active');
             $table->timestamps();
 
-            // Helpful indexes
             $table->index(['department_id', 'designation_id', 'location_id'], 'emp_lookup_idx');
+            // optional:
+            // $table->index('status');
         });
     }
 

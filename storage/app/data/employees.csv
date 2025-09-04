@@ -1,0 +1,198 @@
+Employee Name,EID,Designation,Department,Job Location,Email,Mobile Number
+Md. Golam Murtuza,10,Manager,Accounts & Finance,N11,bappy@agni.com,01612464167
+Mohammad Harun Or Rasid,30,Assistant Manager,Accounts & Finance,N11,harunr07@agni.com,01612464168
+Sultan Mahmud Rassel,32,Senior Manager,Accounts & Finance,N11,rassel@agni.com,01817141812
+Mehedi Hasan,72,Senior Executive,Accounts & Finance,Banani,mhmasud@agni.com,01612464177
+Md. Sumon Sawdagar,558,Deputy Manager,Accounts & Finance,N11,sumonsawdagar@agni.com,01855955195
+Kader Miah,559,Assistant Manager,Accounts & Finance,N10,kadermiah@agni.com,01894802593
+Sudeb Chandra Singha,585,Assistant Manager,Accounts & Finance,N11,sudeb.singha@agni.com,01612464165
+Sabuj Majumder,896,Assistant Manager,Accounts & Finance,N11,sabuj@agni.com,01999497978
+Md. Shaiful Islam,1047,Chief Financial Officer,Accounts & Finance,N11,shaiful.islam@agni.com,01318086701
+Md. Ismail Hossain,14,Manager,Billing,N11,ihsohel@agni.com,01615002224
+Nasim Ahmed,44,Manager,Billing,N11,nasim7@agni.com,01612464159
+Mst. Ainunnahar Rita,168,Senior Executive,Billing,N11,rita@agni.com,01727033166
+Md. Anisul Islam,831,Senior Manager,Billing,N11,anisul@agni.com,01911707565
+Md. Sazzad Hossain,865,Assistant Manager,Billing,N11,sazzad@agni.com,01759545124
+Shah Paran Khan,909,Senior Executive,Billing,N11,shahparan@agni.com,01914183653
+Md. Sohel Arman,910,Senior Executive,Billing,N11,arman@agni.com,01924031727
+Md. Abdul Matin,1014,Senior Executive,Billing,N11,matin@agni.com,01745280192
+Mahmudul Hassan,1015,Senior Executive,Billing,N11,mahmadul@agni.com,01717671271
+Soumit Bhattacharjee,823,Junior Executive,Billing (IIG),N10,soumit@skytelbd.com,01866656062
+Md. Atiar Rahman,895,Assistant Manager,Billing (IIG),N10,atiar@skytelbd.com,01775439666
+Muhammed Shariful Islam,7,Manager,Board Secretariat,N11,sharif@agni.com,01615862332
+Al Helal Md. Moudud Ahammed ACS,770,Company Secretary,Board Secretariat,N11,moudud@agni.com,01723048849
+Tariqul Islam,680,Officer,CAD & Designing,N11,tariqul@agni.com,01915868900
+Jahid Hasan,681,Officer,CAD & Designing,N11,jahid@agni.com,01815295883
+Ahsanur Rahman Sharif,15,Deputy Manager,Fiber,Dhanmondi,eahsan@agni.com,01612464164
+Tanmoy Ahmed,66,Assistant Manager,Fiber,Uttara,ahmed@agni.com,01910075929
+Md. Rahad Hossain,81,Assistant Manager,Fiber,Bogura,rahad@agni.com,01712406217
+Md. Shamim Hossain,87,Assistant Manager,Fiber,Banani,shamim.hosen@agni.com,01612464117
+Mohammad Nazim Uddin Khan,89,Manager,Fiber,Chattogram,nazim.uddin@agni.com,01612464166
+Md. Hadiul Hasan,125,Assistant Manager,Fiber,Z7 Khulna,hadiul@agni.com,01612464107
+Md. Masfiquzzaman Khan,126,Assistant Manager,Fiber,Banani,masfiquzzaman@agni.com,01612464199
+Md. Ruhul Amin,128,Assistant Manager,Fiber,Savar,ruhul.amin@agni.com,01718198998
+Mithun Mandol,135,Senior Executive,Fiber,Motijheel,mithun.mandol@agni.com,01715877360
+Md. Masudur Rahman,139,Senior Executive,Fiber,Z2 Mymensingh,masudur@agni.com,01612464144
+Mohammed Zakir Hossain,140,Senior Executive,Fiber,Z10 Cumilla,zakir@agni.com,01612464139
+Md. Alamin,150,Senior Executive,Fiber,Z3 Sylhet,al-amin@agni.com,01612464163
+Md. Oheduzzaman Mia,153,Senior Executive,Fiber,Banani,oheduzzaman.mia@agni.com,01749095000
+Md. Fazlur Rahman,154,Senior Executive,Fiber,Z5 Rajshahi,fazlur.rahman@agni.com,01791694366
+Ritu Sutradhar,222,Senior Executive,Fiber,Chattogram,ritu.dhar@agni.com,01612464126
+Md. Shahinur Islam,232,Senior Executive,Fiber,Savar,shahinur.islam@agni.com,01956120545
+Iran Munshi,269,Manager,Fiber,N11,iranmunshi@agni.com,01612464185
+Md. Aminur Rahman,424,Executive,Fiber,Z9 Faridpur,mdaminur@agni.com,01752077909
+Md. Foisal Kabir,454,Executive,Fiber,Z6 Jashore,foisal@agni.com,01912568101
+Nurul Azim,469,Executive,Fiber,Z12 Cox's Bazar,nurul.azim@agni.com,01812342137
+Mohammad Abdullah Al Mamun,645,Deputy General Manager,Fiber,N11,mamun@agni.com,01713434388
+Santu Dhali,667,Assistant Network Engineer,Fiber,Z7 Khulna,santu@agni.com,01753633613
+S.M. Mehedi Hasan Noyan,668,Network Engineer,Fiber,Chattogram,smmehedi@agni.com,01701664450
+Ejaj Ahmed,670,Assistant Network Engineer,Fiber,Z8 Barishal,ejaj@agni.com,01737656381
+Md. Rayhan Kabir,686,Senior Executive,Fiber,Z4 Rangpur,rayhan@agni.com,01612464148
+Md. Saddam Hossain,688,Network Engineer,Fiber,Uttara,saddam@agni.com,01935287800
+Tushar Chandra Sarker,690,Executive,Fiber,Gazipur,tushar@agni.com,01894802542
+Md. Anwarul Islam,691,Senior Executive,Fiber,Mirpur,anwarul@agni.com,01894802543
+Md. Tanik Hossain,693,Network Engineer,Fiber,Z5 Sirajganj,tanik@agni.com,01811111997
+Md. Asikur Rahman,694,Assistant Network Engineer,Fiber,Dhanmondi,asikur.rahman@agni.com,01756533714
+Md. Abul Hasnat,716,Junior Executive,Fiber,Narayanganj,abul.hasnat@agni.com,01894802553
+Mirajul Islam,742,Network Engineer,Fiber,Motijheel,mirajul@agni.com,01919413043
+Md. Yousuf Bhuiyan,744,Senior Executive,Fiber,Bashundhara,yousuf@agni.com,01684487004
+Faruk Ahmmed,761,Network Engineer,Fiber,Gazipur,faruk@agni.com,01733242737
+Mohammad Murad Hossain,763,Senior Network Engineer,Fiber,Banani,murad.h@agni.com,01670341627
+Md. Asaduzzaman Khan,784,Assistant Manager,Fiber,Gazipur,asaduzzaman@agni.com,01793316563
+Yasin Arafat,795,Assistant Network Engineer,Fiber,Banani,yasin@agni.com,
+Md. Evan Shaike,805,Executive,Fiber,Banani,s.evan@agni.com,01767635048
+Mohammed Hossain Ibrahim,821,Assistant Manager,Fiber,Z12 Cox's Bazar,Ibrahim@agni.com,01766830956
+Emranur Rahman,832,Executive,Fiber,Uttara,emranur@agni.com,01832900077
+Md. Anichuzzaman,880,Executive,Fiber,Z14 Kushtia,shishir@agni.com,01729445095
+Sofikul Islam,915,Supervisor,Fiber,Narayanganj,hkhj@gmail.com,01310441914
+Taufiq Ahmed,919,Manager,Fiber,N11,taufiq@agni.com,01730372959
+Sani Ranjan Dey,987,Network Engineer,Fiber,Z3 Sylhet,sani@agni.com,01621448477
+Md. Mahbub Alam Shomun,996,Executive,Fiber,Narayanganj,shomun@agni.com,01883332670
+SK Tanjis Hossain,1016,Assistant Manager,Fiber,Z7 Khulna,tanjis@agni.com,01685022504
+Md Shamim Hossain Mondol,998,Unity Game Developer,Game Developer,N11,h.shamim@agni.com,01829899705
+Md. Rasel,1021,3D Game Artist,Game Developer,N11,m.rasel@agni.com,01843897672
+Arifin Nahian Shumonto,1037,Game Concept Artist,Game Developer,N11,arifin@agni.com,01728347500
+Md. Shariful Islam,1048,3D Game Artist,Game Developer,N20,shariful@agni.com,01670709318
+Tanvir .,74,Office Supervisor,General Duty,N11,tanviray01@gmail.com,01937621998
+Md Mehedee Hasan,90,Executive,General Duty,N11,mehedee18@gmail.com,01612464172
+Fariha Nayeem,507,Senior Executive,Human Resources,N10,fariha.nayeem@agni.com,01633633494
+Dulan Krishna Ukil,646,Senior Manager,Human Resources,N10,dulan.ukil@agni.com,01717839513
+Mohammed Abdus Salam,279,Managing Director,Interconnection Exchange,N11,salam@agni.com,01713075668
+Mohammad Jahir Uddin,320,Manager,Interconnection Exchange,Progoti Sharani,Jahir.uddin@agni.com,01986788600
+Ahmed Ur Rahman,321,Head of ICX Operations,Interconnection Exchange,Progoti Sharani,ahmed.rahman@agni.com,01819261910
+Shariar Hossain,323,Deputy Manager,Interconnection Exchange,Progoti Sharani,Shahriar.hossain@agni.com,01612464121
+Md. Sala Uddin Mahmud,387,Executive,Interconnection Exchange,Progoti Sharani,salauddin.mahmud@agni.com,01521517448
+Anik Debnath,846,Executive,Interconnection Exchange,Progoti Sharani,anik@agni.com,01715006471
+Md. Ashaduzzaman,1011,Junior Executive,Interconnection Exchange,Progoti Sharani,ashaduzzaman@agni.com,01515613102
+Tanvir Ahmad,103,Manager,IPT & Systems,N11,tanvir@agni.com,01612464112
+Shaik Mamun Kobir,115,Consultant,IPT & Systems,N11,mamun.kabir@gmail.com,01720958611
+Md. Tanvir Zaman,262,Assistant Manager,IPT & Systems,N11,tanvir.zaman@agni.com,01612464157
+Biplob Kanto Das,534,Deputy Manager,IPT & Systems,N11,biplob.das@agni.com,01612464102
+Md. Rakibul Hasan Rizvi,727,Systems Engineer,IPT & Systems,N11,rizvi@agni.com,01679343895
+Md. Nahidul Islam,810,Systems Engineer,IPT & Systems,N11,nahidul@agni.com,01689721224
+Kashru Parvez,986,Assistant General Manager,IPT & Systems,N11,k.parvez@agni.com,01711463579
+Mohammad Main Uddin Sumon,1002,Deputy Manager,IPT & Systems,N11,sumon@agni.com,01735224452
+Md. Ariful Islam,1008,Assistant General Manager,IPT & Systems,N11,arif@agni.com,01534523477
+Md. Arif Hossain Khan,49,Deputy Manager,LAN,N11,mhossainarif@agni.com,01612464142
+Md. Uzzal Hossain,50,Assistant Manager,LAN,N11,uzzal@agni.com,01612464175
+Zia Shamsi,2,Director,Management,N11,zia@agni.com,01819216210
+Md. Husain Kabir,61,Assistant General Manager,NOC Agni,N11,husain.kabir@agni.com,01615002227
+Rony Chandra Das,124,Manager,NOC Agni,N11,rony@agni.com,01612464135
+Naime Polash,555,Deputy Manager,NOC Agni,N11,naime.polash@agni.com,01770083061
+Saif Hossen,584,Executive,NOC Agni,N10,saif.hossen@agni.com,01311205354
+G M Ashraful Islam,618,Senior Executive,NOC Agni,N10,gmashraful@skytelbd.com,01323600699
+Md. Rokonuzzaman Noyon,624,Deputy Manager,NOC Agni,N11,rokonuzzaman@agni.com,01741618473
+Junaid Abedin Fahim,635,Executive,NOC Agni,N10,junaid@agni.com,01624194184
+Syed Abu Nasir,656,Senior Manager,NOC Agni,N11,syed.nasir@agni.com ,01719864146
+Mohammad Hasanuz Zaman,678,Deputy General Manager,NOC Agni,N11,zaman@agni.com,01716143049
+Md. Amjad Hossain Sujan,796,Deputy Manager,NOC Agni,N10,amjad@skytelbd.com,01812115403
+Md. Rubel Hossain,798,Deputy Manager,NOC Agni,N11,rubel@agni.com,01319401233
+Md. Mahbubur Rahman,809,Deputy Manager,NOC Agni,N11,mrahman@agni.com,01754601662
+Md. Limon Hossain,877,Senior Executive,NOC Agni,N10,limon@skytelbd.com,01685727535
+Dhrubo Ratul Basak,1012,Junior Executive,NOC Agni,N11,ratulbasak@agni.com,01789919224
+Byzid,1017,Junior Executive,NOC Agni,N11,byzid@agni.com,01729845223
+Mohammad Jubair Ahmmed,1018,Junior Executive,NOC Agni,N11,m.jubair@agni.com,01710953812
+Maharabur Rahman Apu,1044,Junior Executive,NOC Agni,N20,apu@agni.com,01828724966
+Mostofa Kamal,1045,Junior Executive,NOC Agni,N20,kamal@agni.com,01785210389
+Md. Abu Rashed,596,Deputy General Manager,NOC IIG,N10,abu.rashed@agni.com,01619626160
+Md. Nader Nihal,617,Senior Executive,NOC IIG,N10,turjo@skytelbd.com,01714798353
+Tanmoy Ghosh,620,Assistant Manager,NOC IIG,N10,tanmoyghosh@skytelbd.com,01620439196
+Md. Nur Mia,625,Senior Executive,NOC IIG,N10,nur.mia@agni.com,01976174980
+Avijit Datta,797,Assistant Manager,NOC IIG,N10,avijit@skytelbd.com,01894802585
+Md. Abul Azad,970,Sr. Executive,NOC IIG,N10,azad@agni.com,01624939354
+Md. Jashim Uddin,985,Senior Executive,NOC IIG,N10,jashim@skytelbd.com,01946581082
+Md. Sagar Hossain,1035,Senior Executive,NOC IIG,N10,sagor@agni.com,01301739259
+Ajwad Abid Mahi,1036,Executive,NOC IIG,N10,abid@skytelbd.com,01912240168
+Muhammad Towfiq Jamal,834,Head of Regulatory Affairs,Regulatory Affairs,N11,towfiq@agni.com,01714165265
+Md. Radoan Hossain,575,Senior Executive,Reseller Support,N10,radoan.hossain@agni.com,01948066781
+Piali Datta,689,Executive,Reseller Support,N11,piali@agni.com,01894802533
+Syed Mohmmed Mashhurul Amin,1049,Head of Retail & Distribution,Retail Sales & Marketing,N10,nobin@agni.com,01714141525
+Md. Ali Kayesar,845,Assistant Manager,Sales & Marketing (MAC),N11,kyesar@agni.com,01919499741
+Md. Golam Rabby,860,Senior Executive,Sales & Marketing (MAC),N10,rabby@agni.com,01996579809
+Md. Ebrahim Hossen,866,Assistant Manager,Sales & Marketing (MAC),Z5 Rajshahi,m.ebrahim@agni.com,01737299226
+Tanvir Ahmed Ovi,1061,Senior Executive,Sales & Marketing (MAC),Z2 Mymensingh,ovi@agni.com,01913585905
+Ahammad Imteaz,1062,Senior Executive,Sales & Marketing (MAC),Z8 Barishal,imteaz@agni.com,01625321515
+Md. Mohitul Islam,1046,Manager,Sales ( Project & Govt.),N11,mohitul@agni.com,01777757133
+A.H.M. Golam Kibria,51,Senior Manager,Service Delivery,N20,kibria@agni.com,01615002228
+Raunak Jahan,106,Senior Executive,Service Delivery,N20,raunak@agni.com,01616868589
+Miskat Jahan,181,Senior Executive,Service Delivery,N20,mun@agni.com,01764295496
+Chanchal Dev Nath,282,Assistant Manager,Service Delivery,N20,chanchal.dev@agni.com,01612464133
+Dipto Kumar Das,512,Senior Executive,Service Delivery,N20,dipto@agni.com,01730616567
+Pranta Chandra Bhowmick,535,Senior Executive,Service Delivery,N20,pranta.bhowmick@agni.com,01876161265
+Ebrahim Hossain,626,Executive,Service Delivery,N20,ebrahim@agni.com,01750690995
+Md. Mostofa Sarker,634,Senior Executive,Service Delivery,N20,mostofa@agni.com,01648471737
+Md. Redwanul Islam,640,Executive,Service Delivery,N20,redwanul.islam@agni.com,01533111203
+Sany Roy,642,Executive,Service Delivery,N20,sany.roy@agni.com,01763540548
+Md. Shahnewas,647,Senior Executive,Service Delivery,N20,shahnewas@agni.com,01750201163
+Ahasan Ullah Riaz,728,Executive,Service Delivery,N20,riaz@agni.com,01643576146
+Readon Khan Ratul,836,Executive,Service Delivery,N20,ratul@agni.com,00
+Sayed Abdul Kadir Al- Nahiun,837,Executive,Service Delivery,N20,nahiun@agni.com,01792822461
+Md. Nurul Islam,889,Executive,Service Delivery,Bashundhara,nurul@agni.com,01838596106
+Md. Shamim reza,977,Executive,Service Delivery,N20,shamim@agni.com,01935257794
+Md. Salauddin Ahammed,1043,Senior Manager,Service Delivery,N20,salauddin@agni.com,01670959393
+Jabbar Miah,8,Assistant General Manager,SLS CORP,N11,jabbar@agni.com,01612464155
+Md. Monzurul Hassan,11,Assistant General Manager,SLS CORP,N11,mhassan@agni.com,01612464153
+Nusrat Aftabi,25,Assistant Manager,SLS CORP,N11,nusrat@agni.com,01711273135
+Ashikur Rahman,34,Manager,SLS CORP,N11,ashikur@agni.com,01612464151
+Farzana Khondoker,39,Senior Manager,SLS CORP,N11,kfarzana@agni.com,01556376683
+Farhana Haque,42,Head of Sales,SLS CORP,N11,farhanaimam@agni.com,01612464150
+Md. Khairul Kabir,95,Manager,SLS CORP,N11,khairul.kobir@agni.com,01612464124
+Md. Sazzadul Islam,627,Senior Executive,SLS CORP,N11,sazzadul@agni.com,01315466846
+Mohammad Mahedee Hasan,648,Deputy Manager,SLS CORP,N10,mahedeehasan@agni.com,01779897009
+Sulab Prasad Das,995,Assistant General Manager,SLS CORP,N11,sulab@agni.com,01711942163
+Mohammad Mizanul Haque,682,Senior Manager,SLS Data,N11,mizan@agni.com,01718382238
+Imtiaz Ahmed,683,Manager,SLS Data,N11,imtiaz@agni.com,01675147254
+Kazi Nuruzzaman,786,Deputy Manager,SLS Data,N11,nuruzzaman@agni.com,01911691170
+A.M.Shahidullah,1004,General Manager,SLS Data,N11,shahidullah@agni.com,01713062922
+Moazzem Hossain,541,Senior Executive,SLS Home,N10,moazzem.hossain@agni.com,01817169789
+Md. Rakibuzzaman,544,Senior Executive,SLS Home,Uttara,rakibuzzaman.hridoy@agni.com,01894802592
+Shuvo Das,573,Senior Executive,SLS Home,Z8 Barishal,shuvo.das@agni.com,01729569144
+Md. Alamin Hosen,577,Assistant Manager,SLS Home,Z5 Sirajganj,alamin.hosen@agni.com,01755310391
+Mohammad Ridoanul Hoque,578,Assistant Manager,SLS Home,Chattogram,ridoanul.hoque@agni.com,01894802503
+Md. Ramjan Ali,579,Senior Executive,SLS Home,Z6 Jashore,ramjan.ali@agni.com,01644521521
+Ariful Islam,586,Deputy Manager,SLS Home,Z14 Kushtia,ariful@agni.com,01873273985
+Amituzzaman Ovi,599,Assistant Manager,SLS Home,Z7 Khulna,amituzzaman@agni.com,01521742594
+Kawsar Ahmed,628,Senior Executive,SLS Home,Bashundhara,kawsar@agni.com,01628661888
+Md. Sharif Uddin,629,Executive,SLS Home,Narayanganj,sharifuddin@agni.com,01910013915
+Subrata Mondal,631,Senior Executive,SLS Home,Bashundhara,subrata@agni.com,01718073277
+Md. Saiful Islam,692,Assistant Manager,SLS Home,Narayanganj,saiful.surjo@agni.com,01829100200
+Md. Shamim Sardar,730,Senior Executive,SLS Home,Z5 Rajshahi,shamim.sardar@agni.com,01894802557
+Md. Nayem Hossain,783,Senior Executive,SLS Home,Z2 Mymensingh,nayem@agni.com,01617427972
+Hasnine Ahmed,833,Officer,SLS Home,Chattogram,hasnine@agni.com,01906273959
+Md. Rifat Hossain,848,Executive,SLS Home,Z4 Rangpur,rifat@agni.com,01773279980
+Md. Kamrul Hasan,850,Executive,SLS Home,Z5 Sirajganj,kamrul@agni.com,01710977915
+Md. Ariful Islam,859,Officer,SLS Home,Mirpur,ariful.islam@agni.com,01956363152
+Shouvik Sarker,868,Junior Executive,SLS Home,Bogura,shouvik@agni.com,01752943593
+Shala Uddin,953,Executive,SLS Home,Z12 Cox's Bazar,nayan@agni.com,01848130941
+Md. Shahruzzaman Antu,954,Direct Sales Agent,SLS Home,Z7 Khulna,Shahruzzaman@agni.com,01839959309
+Sowrav Saha,955,Executive,SLS Home,Gazipur,sowrav@agni.com,01749272708
+ASIF AHMAD,976,Senior Executive,SLS Home,Motijheel,asif.ahmad@agni.com,01686843799
+Syed Md. Zaid,1003,Direct Sales Agent,SLS Home,Z7 Khulna,zaid@agni.com,01784201938
+Gokul Deb,1019,Executive,SLS Home,Z3 Sylhet,gokul@agni.com,01725268747
+Hiron Miah,1020,Senior Executive,SLS Home,Z3 Sylhet,hiron@agni.com,01894802591
+Mohammad Jasim Uddin Talukder,1039,Manager,SLS Home,N11,jasim@agni.com,01712872932
+Md. Ashik Khan,1060,Executive,SLS Home,Gazipur,ashik@agni.com,01302312009
+Md. Asif Hossain,967,Senior Executive,SLS IIG,N10,asif@skytelbd.com,01767206259
+Md. Zulker Nain,994,Assistant Manager,SLS IPT,N11,zulker@agni.com,01842320743
+Md. Hasanul Kabir,999,Assistant Manager,SLS IPT,N11,h.kabir@agni.com,01822397701
+Md. Arafat Hossain,1038,Manager,SLS IPT,N11,arafat@agni.com,01674655952

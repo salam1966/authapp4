@@ -5,8 +5,25 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Validation\Rule;
+use App\Http\Controllers\VehicleController;
 
 Route::get('/', fn () => view('welcome'));
+
+
+Route::middleware([
+    'auth',
+    \App\Http\Middleware\RoleMiddleware::class . ':supervisor,director',
+])->group(function () {
+    Route::resource('vehicles', VehicleController::class)->except(['show']);
+});
+
+
+
+// Route::middleware(['auth', 'role:supervisor'])->group(function () {
+//    Route::resource('vehicles', VehicleController::class)->except(['show']);
+//});
+
+
 
 // ---- Auth (minimal) ----
 Route::get('/login', fn () => view('login'))->name('login');
@@ -123,3 +140,6 @@ Route::get('/debug-admin-users-mw', function () {
         Route::getRoutes()->getByName('admin.users.index')->gatherMiddleware()
     );
 });
+
+
+

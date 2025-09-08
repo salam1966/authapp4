@@ -1,11 +1,14 @@
 <?php
 
+
+
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Validation\Rule;
 use App\Http\Controllers\VehicleController;
+use App\Http\Controllers\FuelTransactionController;
 
 Route::get('/', fn () => view('welcome'));
 
@@ -140,6 +143,29 @@ Route::get('/debug-admin-users-mw', function () {
         Route::getRoutes()->getByName('admin.users.index')->gatherMiddleware()
     );
 });
+
+// routes/web.php
+
+
+Route::middleware('auth')->group(function () {
+    Route::resource('fuel-transactions', FuelTransactionController::class);
+
+    Route::post('fuel-transactions/{fuelTransaction}/submit', [FuelTransactionController::class,'submit'])
+        ->name('fuel-transactions.submit');
+
+    Route::post('fuel-transactions/{fuelTransaction}/approve-supervisor', [FuelTransactionController::class,'approveSupervisor'])
+        ->name('fuel-transactions.approveSupervisor');
+
+    Route::post('fuel-transactions/{fuelTransaction}/approve-director', [FuelTransactionController::class,'approveDirector'])
+        ->name('fuel-transactions.approveDirector');
+
+    Route::post('fuel-transactions/{fuelTransaction}/reject', [FuelTransactionController::class,'reject'])
+        ->name('fuel-transactions.reject');
+
+    Route::post('fuel-transactions/{fuelTransaction}/mark-paid', [FuelTransactionController::class,'markPaid'])
+        ->name('fuel-transactions.markPaid');
+});
+
 
 
 

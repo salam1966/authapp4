@@ -43,7 +43,7 @@ Route::post('/login', function (Request $request) {
             return redirect()->route('admin.users.index');
         }
 
-        return redirect()->intended('/dashboard');
+        return redirect()->intended('/fuel-transactions');
     }
 
     return back()->withErrors(['login' => 'Invalid credentials.']);

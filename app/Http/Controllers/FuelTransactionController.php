@@ -7,7 +7,8 @@ use App\Models\Vehicle;
 use App\Models\Employee;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Foundation\Auth\Access\AuthorizesRequests; 
+use Illuminate\Foundation\Auth\Access\AuthorizesRequests;
+use Illuminate\Support\Facades\Auth;
 
 class FuelTransactionController extends Controller
 {
@@ -45,10 +46,18 @@ class FuelTransactionController extends Controller
     public function create()
     {
         $this->authorize('create', FuelTransaction::class);
+        $user = Auth::user(); 
+        $currentEmployee = $user->employee; 
+
+        if (! $currentEmployee) {
+        abort(403, 'No employee profile linked to your account.');
+        }
 
         return view('fuel-transactions.create', [
             'vehicles'  => Vehicle::orderBy('registration_no')->get(['id','registration_no','model']),
             'employees' => Employee::orderBy('name')->get(['id','name','eid']),
+            'currentEmployee' => $currentEmployee,
+            
         ]);
     }
 
@@ -66,17 +75,25 @@ class FuelTransactionController extends Controller
             FuelTransaction::create($data);
         });
 
-        return redirect()->route('fuel-transactions.index')->with('ok', 'Fuel transaction created.');
+        return redirect()->route('fuel-transactions.index')->with('success', 'Fuel transaction created.');
     }
 
     public function edit(FuelTransaction $fuelTransaction)
     {
         $this->authorize('update', $fuelTransaction);
+        $user = Auth::user(); 
+        $currentEmployee = $user->employee; 
+
+        if (! $currentEmployee) {
+        abort(403, 'No employee profile linked to your account.');
+        }
 
         return view('fuel-transactions.edit', [
             'tx'        => $fuelTransaction,
             'vehicles'  => Vehicle::orderBy('registration_no')->get(['id','registration_no','model']),
             'employees' => Employee::orderBy('name')->get(['id','name','eid']),
+            'currentEmployee'  => $currentEmployee,
+
         ]);
     }
 
